@@ -1,0 +1,157 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Python — backend (healthbridge/backend) + ML training scripts
+# ─────────────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.installed.cfg
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env.local
+ENV/
+env.bak/
+venv.bak/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Secrets — never commit
+# ─────────────────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+credentials.json
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Node.js — frontend (healthbridge/frontend)
+# ─────────────────────────────────────────────────────────────────────────────
+node_modules/
+.pnp/
+.pnp.js
+.yarn/install-state.gz
+
+# Build output
+dist/
+dist-ssr/
+build/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor caches
+*.local
+
+# ─────────────────────────────────────────────────────────────────────────────
+# typeui.sh — generated design-system spec (refresh per session)
+# ─────────────────────────────────────────────────────────────────────────────
+healthbridge/frontend/DESIGN.md
+DESIGN.md
+
+# ─────────────────────────────────────────────────────────────────────────────
+# IDE / Editor
+# ─────────────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Claude / agent config — personal, not for the team
+.claude/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# OS
+# ─────────────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Logs and temp
+# ─────────────────────────────────────────────────────────────────────────────
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ─────────────────────────────────────────────────────────────────────────────
+# ML — generated plots, batch outputs, evaluation artifacts
+# Trained model weights (.pth / .keras / .pkl) are intentionally NOT ignored —
+# this project ships its models in-tree. Add patterns below if you switch to LFS.
+# ─────────────────────────────────────────────────────────────────────────────
+*.pyc
+X-Ray/hackathon_plots/
+ECG/Final_ECG_Samples/preprocessed/
+ct_scan/preprocessed_batch.png
+ct_scan/dataset_samples.png
+ct_scan/class_distribution.png
+ct_scan/test_results.csv
+**/runs/
+**/checkpoints_tmp/
+mlruns/
+wandb/
+
+# Uploaded user images (if local Cloudinary cache is ever added)
+uploads/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Misc generated artifacts
+# ─────────────────────────────────────────────────────────────────────────────
+*.pptx.bak
+make_pptx.log
